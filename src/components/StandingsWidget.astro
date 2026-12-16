@@ -1,3 +1,7 @@
+---
+import LeagueTable from './LeagueTable.astro';
+---
+
 <aside class="standings-widget" aria-label="Compact League Standings">
 	<div class="widget-top">
 		<h2>🏆 Standings</h2>
@@ -17,19 +21,170 @@
 		<button class="w-tab" data-target="sgp" type="button">SGP</button>
 	</div>
 
-	<div class="widget-panel" data-panel="pge-ekstraliga">
+	<!-- 2027 Panels -->
+	<div class="widget-panel" data-season="2027" data-panel="pge-ekstraliga">
 		<LeagueTable league="pge-ekstraliga" season="2027" compact={true} />
 	</div>
 
-	<div class="widget-panel hidden" data-panel="sgb-premiership">
+	<div class="widget-panel hidden" data-season="2027" data-panel="sgb-premiership">
 		<LeagueTable league="sgb-premiership" season="2027" compact={true} />
 	</div>
 
-	<div class="widget-panel hidden" data-panel="sgb-championship">
+	<div class="widget-panel hidden" data-season="2027" data-panel="sgb-championship">
 		<LeagueTable league="sgb-championship" season="2027" compact={true} />
 	</div>
 
-	<div class="widget-panel hidden" data-panel="sgp">
+	<div class="widget-panel hidden" data-season="2027" data-panel="sgp">
 		<LeagueTable league="sgp" season="2027" compact={true} />
 	</div>
+
+	<!-- 2026 Panels (delete these 4 divs later when retiring 2026) -->
+	<div class="widget-panel hidden" data-season="2026" data-panel="pge-ekstraliga">
+		<LeagueTable league="pge-ekstraliga" season="2026" compact={true} />
+	</div>
+
+	<div class="widget-panel hidden" data-season="2026" data-panel="sgb-premiership">
+		<LeagueTable league="sgb-premiership" season="2026" compact={true} />
+	</div>
+
+	<div class="widget-panel hidden" data-season="2026" data-panel="sgb-championship">
+		<LeagueTable league="sgb-championship" season="2026" compact={true} />
+	</div>
+
+	<div class="widget-panel hidden" data-season="2026" data-panel="sgp">
+		<LeagueTable league="sgp-2026" season="2026" compact={true} />
+	</div>
 </aside>
+
+<style>
+	.standings-widget {
+		width: 100%;
+		box-sizing: border-box;
+		margin: 1.5rem 0 2.5rem;
+		padding: 1.25rem;
+		background: var(--text-lighter, #f8fafc);
+		border: 1px solid var(--text-lighter, #e5e7eb);
+		border-radius: 10px;
+	}
+	.widget-top {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		margin-bottom: 0.85rem;
+	}
+	.widget-top h2 {
+		margin: 0;
+		font-size: 1.25rem;
+		font-family: var(--font-display, inherit);
+	}
+	.season-tabs {
+		display: inline-flex;
+		gap: 0.3rem;
+	}
+	.s-tab {
+		padding: 0.25rem 0.65rem;
+		font-size: 0.8rem;
+		font-weight: 700;
+		border: 1px solid var(--text-lighter, #d1d5db);
+		border-radius: 999px;
+		background: #fff;
+		color: var(--text, #111);
+		cursor: pointer;
+	}
+	.s-tab.active {
+		background: var(--text, #111);
+		border-color: var(--text, #111);
+		color: #fff;
+	}
+	.widget-link {
+		font-size: 0.9rem;
+		font-weight: 700;
+		color: var(--accent, #d32f2f);
+		text-decoration: none;
+	}
+	.widget-link:hover {
+		text-decoration: underline;
+	}
+	.widget-tabs {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.45rem;
+		margin-bottom: 0.75rem;
+	}
+	.w-tab {
+		flex: 1 1 auto;
+		padding: 0.5rem 0.75rem;
+		font-size: 0.85rem;
+		font-weight: 700;
+		border: 1px solid var(--text-lighter, #d1d5db);
+		border-radius: 6px;
+		background: #fff;
+		color: var(--text, #111);
+		cursor: pointer;
+	}
+	.w-tab.active {
+		background: var(--accent, #d32f2f);
+		border-color: var(--accent, #d32f2f);
+		color: #fff;
+	}
+	.widget-panel.hidden {
+		display: none;
+	}
+	.standings-widget :global(.league-table-wrapper) {
+		margin: 0.5rem 0 0;
+	}
+	.standings-widget :global(.league-header) {
+		padding: 0.75rem 1rem;
+	}
+	.standings-widget :global(.league-header h3) {
+		font-size: 1rem;
+	}
+	.standings-widget :global(.league-table th),
+	.standings-widget :global(.league-table td) {
+		padding: 0.55rem 0.5rem;
+		font-size: 0.9rem;
+	}
+	.standings-widget :global(.col-team) {
+		min-width: 0;
+		white-space: normal;
+	}
+</style>
+
+<script>
+	document.querySelectorAll('.standings-widget').forEach((widget) => {
+		const seasonTabs = widget.querySelectorAll('.s-tab');
+		const leagueTabs = widget.querySelectorAll('.w-tab');
+		const panels = widget.querySelectorAll('.widget-panel');
+
+		let currentSeason = '2027';
+		let currentLeague = 'pge-ekstraliga';
+
+		const updatePanels = () => {
+			panels.forEach((panel) => {
+				const matchesSeason = panel.getAttribute('data-season') === currentSeason;
+				const matchesLeague = panel.getAttribute('data-panel') === currentLeague;
+				panel.classList.toggle('hidden', !(matchesSeason && matchesLeague));
+			});
+		};
+
+		seasonTabs.forEach((tab) => {
+			tab.addEventListener('click', () => {
+				currentSeason = tab.getAttribute('data-season') || '2027';
+				seasonTabs.forEach((t) => t.classList.remove('active'));
+				tab.classList.add('active');
+				updatePanels();
+			});
+		});
+
+		leagueTabs.forEach((tab) => {
+			tab.addEventListener('click', () => {
+				currentLeague = tab.getAttribute('data-target') || 'pge-ekstraliga';
+				leagueTabs.forEach((t) => t.classList.remove('active'));
+				tab.classList.add('active');
+				updatePanels();
+			});
+		});
+	});
+</script>
