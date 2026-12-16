@@ -1,1 +1,16 @@
 
+{
+  "pge-ekstraliga": {
+    "title": "2027 PGE Ekstraliga Standings",
+    "updated": "Pre-Season 2027",
+    "format": "polish",
+    "playoffSpots": 4,
+    "relegationSpots": 1,
+    "teams": [
+      { "pos": 1, "name": "Toruń", "m": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "diff": "0", "pts": 0 },
+      { "pos": 2, "name": "Wrocław", "m": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "diff": "0", "pts": 0 },
+      { "pos": 3, "name": "Lublin", "m": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "diff": "0", "pts": 0 },
+      { "pos": 4, "name": "Leszno", "m": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "diff": "0", "pts": 0 }
+    ]
+  }
+}
