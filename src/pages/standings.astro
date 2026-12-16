@@ -8,8 +8,8 @@ import LeagueTable from '../components/LeagueTable.astro';
 <html lang="en">
 	<head>
 		<BaseHead 
-			title="2026 Speedway League Standings & Championship Tables | SpeedwayWorld" 
-			description="Official 2026 speedway standings for PGE Ekstraliga, ROWE Motor Oil Premiership, Cab Direct Championship, and Speedway Grand Prix (SGP)." 
+			title="Speedway League Standings & Tables | SpeedwayWorld" 
+			description="Track official speedway standings across Polish, British, and FIM World Championship competitions." 
 		/>
 		<style>
 			.standings-page {
@@ -32,8 +32,31 @@ import LeagueTable from '../components/LeagueTable.astro';
 			.standings-hero p {
 				color: rgb(var(--gray-dark, 75, 85, 99));
 				max-width: 640px;
-				margin: 0 auto 1.5rem;
+				margin: 0 auto 1.25rem;
 				line-height: 1.6;
+			}
+			.season-switch {
+				display: inline-flex;
+				gap: 0.4rem;
+				margin-bottom: 1.25rem;
+				padding: 0.3rem;
+				background: var(--text-lighter, #f3f4f6);
+				border-radius: 999px;
+			}
+			.season-btn {
+				padding: 0.45rem 1.2rem;
+				border: none;
+				border-radius: 999px;
+				background: transparent;
+				color: var(--text, #111);
+				font-size: 0.9rem;
+				font-weight: 700;
+				cursor: pointer;
+				transition: all 0.15s ease;
+			}
+			.season-btn.active {
+				background: var(--text, #111);
+				color: #fff;
 			}
 			.league-tabs {
 				display: flex;
@@ -73,56 +96,94 @@ import LeagueTable from '../components/LeagueTable.astro';
 		<Header />
 		<main class="standings-page">
 			<div class="standings-hero">
-				<h1>2026 Speedway Standings &amp; Tables</h1>
+				<h1>Speedway Standings &amp; Tables</h1>
 				<p>
-					Track the latest official league tables and world championship points across Polish, British, and FIM Speedway competitions.
+					Official league standings and world championship points across Polish, British, and FIM Speedway competitions.
 				</p>
+
+				<div>
+					<div class="season-switch" role="tablist" aria-label="Select season">
+						<button class="season-btn" data-season="2026" type="button">2026 Season</button>
+						<button class="season-btn active" data-season="2027" type="button">2027 Season</button>
+					</div>
+				</div>
 
 				<div class="league-tabs" role="tablist" aria-label="Filter league standings">
 					<button class="tab-btn active" data-filter="all" type="button">All Tables</button>
 					<button class="tab-btn" data-filter="pge-ekstraliga" type="button">🇵🇱 PGE Ekstraliga</button>
 					<button class="tab-btn" data-filter="sgb-premiership" type="button">🇬🇧 SGB Premiership</button>
 					<button class="tab-btn" data-filter="sgb-championship" type="button">🇬🇧 SGB Championship</button>
-					<button class="tab-btn" data-filter="sgp-2026" type="button">🏆 SGP World Championship</button>
+					<button class="tab-btn" data-filter="sgp" type="button">🏆 SGP World Championship</button>
 				</div>
 			</div>
 
-			<section class="table-section" data-league="pge-ekstraliga">
-				<LeagueTable league="pge-ekstraliga" />
+			<!-- 2027 Sections -->
+			<section class="table-section" data-season="2027" data-league="pge-ekstraliga">
+				<LeagueTable league="pge-ekstraliga" season="2027" />
 			</section>
 
-			<section class="table-section" data-league="sgb-premiership">
-				<LeagueTable league="sgb-premiership" />
+			<section class="table-section" data-season="2027" data-league="sgb-premiership">
+				<LeagueTable league="sgb-premiership" season="2027" />
 			</section>
 
-			<section class="table-section" data-league="sgb-championship">
-				<LeagueTable league="sgb-championship" />
+			<section class="table-section" data-season="2027" data-league="sgb-championship">
+				<LeagueTable league="sgb-championship" season="2027" />
 			</section>
 
-			<section class="table-section" data-league="sgp-2026">
-				<LeagueTable league="sgp-2026" />
+			<section class="table-section" data-season="2027" data-league="sgp">
+				<LeagueTable league="sgp" season="2027" />
+			</section>
+
+			<!-- 2026 Sections (delete these 4 sections later when retiring 2026) -->
+			<section class="table-section hidden" data-season="2026" data-league="pge-ekstraliga">
+				<LeagueTable league="pge-ekstraliga" season="2026" />
+			</section>
+
+			<section class="table-section hidden" data-season="2026" data-league="sgb-premiership">
+				<LeagueTable league="sgb-premiership" season="2026" />
+			</section>
+
+			<section class="table-section hidden" data-season="2026" data-league="sgb-championship">
+				<LeagueTable league="sgb-championship" season="2026" />
+			</section>
+
+			<section class="table-section hidden" data-season="2026" data-league="sgp">
+				<LeagueTable league="sgp-2026" season="2026" />
 			</section>
 		</main>
 		<Footer />
 
 		<script>
-			const buttons = document.querySelectorAll('.tab-btn');
+			const seasonButtons = document.querySelectorAll('.season-btn');
+			const leagueButtons = document.querySelectorAll('.tab-btn');
 			const sections = document.querySelectorAll('.table-section');
 
-			buttons.forEach((btn) => {
+			let activeSeason = '2027';
+			let activeLeague = 'all';
+
+			const filterTables = () => {
+				sections.forEach((sec) => {
+					const matchesSeason = sec.getAttribute('data-season') === activeSeason;
+					const matchesLeague = activeLeague === 'all' || sec.getAttribute('data-league') === activeLeague;
+					sec.classList.toggle('hidden', !(matchesSeason && matchesLeague));
+				});
+			};
+
+			seasonButtons.forEach((btn) => {
 				btn.addEventListener('click', () => {
-					const filter = btn.getAttribute('data-filter');
-
-					buttons.forEach((b) => b.classList.remove('active'));
+					activeSeason = btn.getAttribute('data-season') || '2027';
+					seasonButtons.forEach((b) => b.classList.remove('active'));
 					btn.classList.add('active');
+					filterTables();
+				});
+			});
 
-					sections.forEach((sec) => {
-						if (filter === 'all' || sec.getAttribute('data-league') === filter) {
-							sec.classList.remove('hidden');
-						} else {
-							sec.classList.add('hidden');
-						}
-					});
+			leagueButtons.forEach((btn) => {
+				btn.addEventListener('click', () => {
+					activeLeague = btn.getAttribute('data-filter') || 'all';
+					leagueButtons.forEach((b) => b.classList.remove('active'));
+					btn.classList.add('active');
+					filterTables();
 				});
 			});
 		</script>
