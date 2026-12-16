@@ -1,0 +1,69 @@
+{
+  "pge-ekstraliga": {
+    "title": "2026 PGE Ekstraliga League Table (Poland)",
+    "updated": "10 Sep 2026",
+    "format": "polish",
+    "playoffSpots": 4,
+    "relegationSpots": 1,
+    "teams": [
+      { "pos": 1, "name": "Betard Sparta Wrocław (WRO)", "m": 14, "w": 10, "d": 0, "l": 4, "bp": 7, "diff": "+94", "pts": 27 },
+      { "pos": 2, "name": "KS Apator Toruń (TOR - M)", "m": 14, "w": 10, "d": 0, "l": 4, "bp": 4, "diff": "+107", "pts": 24 },
+      { "pos": 3, "name": "Orlen Oil Motor Lublin (LUB)", "m": 14, "w": 9, "d": 0, "l": 5, "bp": 4, "diff": "+73", "pts": 22 },
+      { "pos": 4, "name": "Fogo Unia Leszno (LES - B)", "m": 14, "w": 8, "d": 0, "l": 6, "bp": 5, "diff": "+72", "pts": 21 },
+      { "pos": 5, "name": "Bayersystem GKM Grudziądz (GRU)", "m": 14, "w": 7, "d": 1, "l": 6, "bp": 2, "diff": "+11", "pts": 17 },
+      { "pos": 6, "name": "ebut.pl Stal Gorzów (GOR)", "m": 14, "w": 6, "d": 1, "l": 7, "bp": 3, "diff": "+13", "pts": 16 },
+      { "pos": 7, "name": "NovyHotel Falubaz Zielona Góra (ZIE)", "m": 14, "w": 5, "d": 0, "l": 9, "bp": 1, "diff": "-100", "pts": 11 },
+      { "pos": 8, "name": "Krono-Plast Włókniarz Częstochowa (CZE)", "m": 14, "w": 0, "d": 0, "l": 14, "bp": 0, "diff": "-270", "pts": 0 }
+    ]
+  },
+  "sgb-premiership": {
+    "title": "ROWE Motor Oil Premiership League Table",
+    "updated": "10 Sep 2026",
+    "format": "british",
+    "playoffSpots": 4,
+    "relegationSpots": 0,
+    "teams": [
+      { "pos": 1, "name": "Belle Vue Aces", "m": 18, "w": 9, "d": 0, "l": 0, "f": 901, "a": 718, "pts": 26, "totalPts": 33 },
+      { "pos": 2, "name": "Leicester Lions", "m": 18, "w": 9, "d": 0, "l": 0, "f": 814, "a": 806, "pts": 22, "totalPts": 27 },
+      { "pos": 3, "name": "Sheffield Tigers", "m": 18, "w": 8, "d": 0, "l": 1, "f": 826, "a": 782, "pts": 19, "totalPts": 23 },
+      { "pos": 4, "name": "Ipswich Witches", "m": 18, "w": 8, "d": 0, "l": 1, "f": 783, "a": 835, "pts": 18, "totalPts": 22 },
+      { "pos": 5, "name": "King’s Lynn Stars", "m": 18, "w": 5, "d": 1, "l": 3, "f": 775, "a": 832, "pts": 13, "totalPts": 17 },
+      { "pos": 6, "name": "Northampton Foxes", "m": 18, "w": 4, "d": 1, "l": 4, "f": 746, "a": 872, "pts": 10, "totalPts": 10 }
+    ]
+  },
+  "sgb-championship": {
+    "title": "Cab Direct Championship League Table",
+    "updated": "10 Sep 2026",
+    "format": "british",
+    "playoffSpots": 4,
+    "relegationSpots": 0,
+    "teams": [
+      { "pos": 1, "name": "Poole Pirates", "m": 16, "w": 8, "d": 0, "l": 0, "f": 823, "a": 616, "pts": 22, "totalPts": 30 },
+      { "pos": 2, "name": "Glasgow Tigers", "m": 16, "w": 7, "d": 1, "l": 0, "f": 727, "a": 689, "pts": 20, "totalPts": 26 },
+      { "pos": 3, "name": "Scunthorpe Scorpions", "m": 16, "w": 7, "d": 1, "l": 0, "f": 748, "a": 691, "pts": 18, "totalPts": 24 },
+      { "pos": 4, "name": "Edinburgh Monarchs", "m": 16, "w": 6, "d": 2, "l": 0, "f": 719, "a": 720, "pts": 18, "totalPts": 22 },
+      { "pos": 5, "name": "Berwick Bandits", "m": 16, "w": 8, "d": 0, "l": 0, "f": 704, "a": 735, "pts": 16, "totalPts": 19 },
+      { "pos": 6, "name": "Redcar Bears", "m": 15, "w": 6, "d": 0, "l": 2, "f": 663, "a": 687, "pts": 14, "totalPts": 18 },
+      { "pos": 7, "name": "Plymouth Gladiators", "m": 16, "w": 6, "d": 0, "l": 2, "f": 686, "a": 751, "pts": 14, "totalPts": 17 },
+      { "pos": 8, "name": "Oxford Cheetahs", "m": 16, "w": 5, "d": 1, "l": 2, "f": 665, "a": 750, "pts": 11, "totalPts": 11 },
+      { "pos": 9, "name": "Workington Comets", "m": 15, "w": 3, "d": 1, "l": 3, "f": 626, "a": 722, "pts": 9, "totalPts": 10 }
+    ]
+  },
+  "sgp-2026": {
+    "title": "2026 Speedway Grand Prix (SGP) World Championship Standings",
+    "updated": "10 Sep 2026",
+    "format": "sgp",
+    "playoffSpots": 0,
+    "relegationSpots": 0,
+    "teams": [
+      { "pos": 1, "name": "Bartosz Zmarzlik", "country": "Poland", "pts": 129 },
+      { "pos": 2, "name": "Brady Kurtz", "country": "Australia", "pts": 125 },
+      { "pos": 3, "name": "Robert Lambert", "country": "Great Britain", "pts": 119 },
+      { "pos": 4, "name": "Michael Jepsen Jensen", "country": "Denmark", "pts": 88 },
+      { "pos": 5, "name": "Patryk Dudek", "country": "Poland", "pts": 81 },
+      { "pos": 6, "name": "Kasper Woryna", "country": "Poland", "pts": 78 },
+      { "pos": 7, "name": "Leon Madsen", "country": "Poland", "pts": 72 },
+      { "pos": 8, "name": "Max Fricke", "country": "Australia", "pts": 71 }
+    ]
+  }
+}
