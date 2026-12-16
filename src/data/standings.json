@@ -1,0 +1,24 @@
+{
+  "pge-ekstraliga": {
+    "title": "PGE Ekstraliga 2026 Standings",
+    "updated": "13 Sep 2026",
+    "playoffSpots": 4,
+    "relegationSpots": 1,
+    "teams": [
+      { "pos": 1, "name": "Motor Lublin", "m": 14, "w": 12, "d": 0, "l": 2, "bp": 6, "diff": "+142", "pts": 30 },
+      { "pos": 2, "name": "Betard Sparta Wrocław", "m": 14, "w": 10, "d": 1, "l": 3, "bp": 5, "diff": "+88", "pts": 26 },
+      { "pos": 3, "name": "KS Apator Toruń", "m": 14, "w": 8, "d": 0, "l": 6, "bp": 4, "diff": "+24", "pts": 20 },
+      { "pos": 4, "name": "Fogo Unia Leszno", "m": 14, "w": 7, "d": 1, "l": 6, "bp": 3, "diff": "-12", "pts": 18 }
+    ]
+  },
+  "sgb-premiership": {
+    "title": "ROWE Motor Oil Premiership 2026",
+    "updated": "14 Sep 2026",
+    "playoffSpots": 4,
+    "relegationSpots": 0,
+    "teams": [
+      { "pos": 1, "name": "Belle Vue Aces", "m": 12, "w": 9, "d": 0, "l": 3, "bp": 5, "diff": "+74", "pts": 23 },
+      { "pos": 2, "name": "Ipswich Witches", "m": 12, "w": 8, "d": 0, "l": 4, "bp": 4, "diff": "+48", "pts": 20 }
+    ]
+  }
+}
