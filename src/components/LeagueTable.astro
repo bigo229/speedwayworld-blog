@@ -14,6 +14,13 @@ if (!data) {
 }
 
 const totalTeams = data.teams.length;
+
+const rows = data.teams.map((team) => {
+	const isPlayoff = team.pos <= data.playoffSpots;
+	const isRelegation = data.relegationSpots > 0 && team.pos > totalTeams - data.relegationSpots;
+	const rowClass = isPlayoff ? 'zone-playoff' : isRelegation ? 'zone-relegation' : '';
+	return { ...team, rowClass };
+});
 ---
 
 <div class="league-table-wrapper">
@@ -30,45 +37,38 @@ const totalTeams = data.teams.length;
 					<th class="col-team">Team</th>
 					<th>M</th>
 					{!compact && (
-						<>
+						<Fragment>
 							<th>W</th>
 							<th>D</th>
 							<th>L</th>
 							<th>BP</th>
-						</>
+						</Fragment>
 					)}
 					<th>Diff</th>
 					<th class="col-pts">Pts</th>
 				</tr>
 			</thead>
 			<tbody>
-				{data.teams.map((team) => {
-					const isPlayoff = team.pos <= data.playoffSpots;
-					const isRelegation = data.relegationSpots > 0 && team.pos > totalTeams - data.relegationSpots;
-					const rowClass = isPlayoff ? 'zone-playoff' : isRelegation ? 'zone-relegation' : '';
-
-					return (
-						<tr class={rowClass}>
-							<td class="col-pos">{team.pos}</td>
-							<td class="col-team">{team.name}</td>
-							<td>{team.m}</td>
-							{!compact && (
-								<>
-									<td>{team.w}</td>
-									<td>{team.d}</td>
-									<td>{team.l}</td>
-									<td>{team.bp}</td>
-								</>
-							)}
-							<td class="col-diff">{team.diff}</td>
-							<td class="col-pts">{team.pts}</td>
-						</tr>
-					);
-				})}
+				{rows.map((team) => (
+					<tr class={team.rowClass}>
+						<td class="col-pos">{team.pos}</td>
+						<td class="col-team">{team.name}</td>
+						<td>{team.m}</td>
+						{!compact && (
+							<Fragment>
+								<td>{team.w}</td>
+								<td>{team.d}</td>
+								<td>{team.l}</td>
+								<td>{team.bp}</td>
+							</Fragment>
+						)}
+						<td class="col-diff">{team.diff}</td>
+						<td class="col-pts">{team.pts}</td>
+					</tr>
+				))}
 			</tbody>
 		</table>
 	</div>
-
 	<div class="league-legend">
 		{data.playoffSpots > 0 && (
 			<span class="legend-item">
