@@ -86,6 +86,8 @@ const archives = groupByMonth(allPosts);
 		</div>
 		<div class="main-layout">
 			<main class="main-content">
+<!-- Place this inside your sidebar or main layout where you want the widget -->
+<StandingsWidget />
 				{posts.map((post) => (
 					<article class="post-card">
 						<a href={`/blog/${post.slug || post.id}/`}>
@@ -104,6 +106,8 @@ const archives = groupByMonth(allPosts);
 					</article>
 				))}
 				
+<!-- Place this inside your sidebar or main layout where you want the widget -->
+<StandingsWidget />
 				<!-- CLEAN HOME PAGINATION CONTEXT -->
 				<nav class="pagination" aria-label="Pagination">
 					<span class="current">1</span>
