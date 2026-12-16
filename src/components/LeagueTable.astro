@@ -1,16 +1,24 @@
 ---
-import standingsData from '../data/standings.json';
+import standings2026 from '../data/standings-2026.json';
+import standings2027 from '../data/standings-2027.json';
+
+const seasons = {
+	'2026': standings2026,
+	'2027': standings2027,
+} as const;
 
 interface Props {
-	league: keyof typeof standingsData;
+	league: string;
+	season?: '2026' | '2027';
 	compact?: boolean;
 }
 
-const { league, compact = false } = Astro.props;
-const data = standingsData[league] as any;
+const { league, season = '2026', compact = false } = Astro.props;
+const seasonData = seasons[season] as Record<string, any>;
+const data = seasonData?.[league];
 
 if (!data) {
-	throw new Error(`League "${league}" not found in src/data/standings.json`);
+	throw new Error(`League "${league}" not found in standings-${season}.json`);
 }
 
 const format = data.format || 'polish';
