@@ -1,4 +1,3 @@
-
 {
   "pge-ekstraliga": {
     "title": "2027 PGE Ekstraliga Standings",
@@ -11,6 +10,36 @@
       { "pos": 2, "name": "Wrocław", "m": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "diff": "0", "pts": 0 },
       { "pos": 3, "name": "Lublin", "m": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "diff": "0", "pts": 0 },
       { "pos": 4, "name": "Leszno", "m": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "diff": "0", "pts": 0 }
+    ]
+  },
+  "sgb-premiership": {
+    "title": "2027 ROWE Motor Oil Premiership",
+    "updated": "Pre-Season 2027",
+    "format": "british",
+    "playoffSpots": 4,
+    "relegationSpots": 0,
+    "teams": [
+      { "pos": 1, "name": "Belle Vue Aces", "m": 0, "w": 0, "d": 0, "l": 0, "f": 0, "a": 0, "pts": 0, "totalPts": 0 }
+    ]
+  },
+  "sgb-championship": {
+    "title": "2027 Cab Direct Championship",
+    "updated": "Pre-Season 2027",
+    "format": "british",
+    "playoffSpots": 4,
+    "relegationSpots": 0,
+    "teams": [
+      { "pos": 1, "name": "Poole Pirates", "m": 0, "w": 0, "d": 0, "l": 0, "f": 0, "a": 0, "pts": 0, "totalPts": 0 }
+    ]
+  },
+  "sgp": {
+    "title": "2027 Speedway Grand Prix (SGP)",
+    "updated": "Pre-Season 2027",
+    "format": "sgp",
+    "playoffSpots": 0,
+    "relegationSpots": 0,
+    "teams": [
+      { "pos": 1, "name": "Robert Lambert", "country": "Great Britain", "pts": 0 }
     ]
   }
 }
