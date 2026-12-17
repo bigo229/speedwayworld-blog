@@ -1,45 +1,396 @@
 {
   "pge-ekstraliga": {
-    "title": "2027 PGE Ekstraliga Standings",
-    "updated": "Pre-Season 2027",
-    "format": "polish",
-    "playoffSpots": 4,
     "relegationSpots": 1,
+    "title": "2027 PGE Ekstraliga Standings",
+    "playoffSpots": 4,
     "teams": [
-      { "pos": 1, "name": "Toruń", "m": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "diff": "0", "pts": 0 },
-      { "pos": 2, "name": "Wrocław", "m": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "diff": "0", "pts": 0 },
-      { "pos": 3, "name": "Lublin", "m": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "diff": "0", "pts": 0 },
-      { "pos": 4, "name": "Leszno", "m": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "diff": "0", "pts": 0 }
-    ]
+      {
+        "pts": 0,
+        "pos": 1,
+        "d": 0,
+        "w": 0,
+        "name": "PRES GRUPA DEWELOPERSKA Toruń ( M )",
+        "l": 0,
+        "diff": "0",
+        "bp": 0,
+        "m": 0
+      },
+      {
+        "pts": 0,
+        "pos": 2,
+        "d": 0,
+        "w": 0,
+        "name": "BETARD SPARTA Wrocław",
+        "l": 0,
+        "diff": "0",
+        "bp": 0,
+        "m": 0
+      },
+      {
+        "pts": 0,
+        "pos": 3,
+        "d": 0,
+        "w": 0,
+        "name": "ORLEN OIL MOTOR Lublin",
+        "l": 0,
+        "diff": "0",
+        "bp": 0,
+        "m": 0
+      },
+      {
+        "pts": 0,
+        "pos": 4,
+        "d": 0,
+        "w": 0,
+        "name": "FOGO UNIA Leszno",
+        "l": 0,
+        "diff": "0",
+        "bp": 0,
+        "m": 0
+      },
+      {
+        "pts": 0,
+        "pos": 5,
+        "d": 0,
+        "w": 0,
+        "name": "BAYERSYSTEM GKM Grudziądz",
+        "l": 0,
+        "diff": "0",
+        "bp": 0,
+        "m": 0
+      },
+      {
+        "pts": 0,
+        "pos": 6,
+        "d": 0,
+        "w": 0,
+        "name": "STELMET FALUBAZ Zielona Góra",
+        "l": 0,
+        "diff": "0",
+        "bp": 0,
+        "m": 0
+      },
+      {
+        "pts": 0,
+        "pos": 7,
+        "d": 0,
+        "w": 0,
+        "name": "GEZET STAL Gorzów",
+        "l": 0,
+        "diff": "0",
+        "bp": 0,
+        "m": 0
+      },
+      {
+        "pts": 0,
+        "pos": 8,
+        "d": 0,
+        "w": 0,
+        "name": "ABRAMCZYK POLONIA Bydgoszcz ( B )",
+        "l": 0,
+        "diff": "0",
+        "bp": 0,
+        "m": 0
+      }
+    ],
+    "updated": "17 Dec 2026",
+    "format": "polish"
   },
   "sgb-premiership": {
+    "relegationSpots": 0,
     "title": "2027 ROWE Motor Oil Premiership",
-    "updated": "Pre-Season 2027",
-    "format": "british",
     "playoffSpots": 4,
-    "relegationSpots": 0,
     "teams": [
-      { "pos": 1, "name": "Belle Vue Aces", "m": 0, "w": 0, "d": 0, "l": 0, "f": 0, "a": 0, "pts": 0, "totalPts": 0 }
-    ]
-  },
-  "sgb-championship": {
-    "title": "2027 Cab Direct Championship",
+      {
+        "pts": 0,
+        "pos": 1,
+        "d": 0,
+        "f": 0,
+        "w": 0,
+        "name": "Belle Vue Aces",
+        "l": 0,
+        "a": 0,
+        "m": 0,
+        "totalPts": 0
+      },
+      {
+        "pts": 0,
+        "pos": 2,
+        "d": 0,
+        "f": 0,
+        "w": 0,
+        "name": "Ipswich Witches",
+        "l": 0,
+        "a": 0,
+        "m": 0,
+        "totalPts": 0
+      },
+      {
+        "pts": 0,
+        "pos": 3,
+        "d": 0,
+        "f": 0,
+        "w": 0,
+        "name": "King's Lynn Stars",
+        "l": 0,
+        "a": 0,
+        "m": 0,
+        "totalPts": 0
+      },
+      {
+        "pts": 0,
+        "pos": 4,
+        "d": 0,
+        "f": 0,
+        "w": 0,
+        "name": "Leicester Lions",
+        "l": 0,
+        "a": 0,
+        "m": 0,
+        "totalPts": 0
+      },
+      {
+        "pts": 0,
+        "pos": 5,
+        "d": 0,
+        "f": 0,
+        "w": 0,
+        "name": "Northampton",
+        "l": 0,
+        "a": 0,
+        "m": 0,
+        "totalPts": 0
+      },
+      {
+        "pts": 0,
+        "pos": 6,
+        "d": 0,
+        "f": 0,
+        "w": 0,
+        "name": "Sheffield Tigers",
+        "l": 0,
+        "a": 0,
+        "m": 0,
+        "totalPts": 0
+      }
+    ],
     "updated": "Pre-Season 2027",
-    "format": "british",
-    "playoffSpots": 4,
-    "relegationSpots": 0,
-    "teams": [
-      { "pos": 1, "name": "Poole Pirates", "m": 0, "w": 0, "d": 0, "l": 0, "f": 0, "a": 0, "pts": 0, "totalPts": 0 }
-    ]
+    "format": "british"
   },
   "sgp": {
-    "title": "2027 Speedway Grand Prix (SGP)",
-    "updated": "Pre-Season 2027",
-    "format": "sgp",
-    "playoffSpots": 0,
     "relegationSpots": 0,
+    "title": "2027 Speedway Grand Prix (SGP)",
+    "playoffSpots": 0,
     "teams": [
-      { "pos": 1, "name": "Robert Lambert", "country": "Great Britain", "pts": 0 }
-    ]
+      {
+        "country": "Great Britain",
+        "pos": 1,
+        "name": "Robert Lambert",
+        "pts": 0
+      },
+      {
+        "country": "Poland",
+        "pos": 2,
+        "name": "Bartosz Zmarzlik",
+        "pts": 0
+      },
+      {
+        "country": "Australia",
+        "pos": 3,
+        "name": "Brady Kurtz",
+        "pts": 0
+      },
+      {
+        "country": "Denmark",
+        "pos": 4,
+        "name": "Mikkel Michelsen",
+        "pts": 0
+      },
+      {
+        "country": "Poland",
+        "pos": 5,
+        "name": "Patryk Dudek",
+        "pts": 0
+      },
+      {
+        "country": "Denmark",
+        "pos": 6,
+        "name": "Leon Madsen",
+        "pts": 0
+      },
+      {
+        "country": "Australia",
+        "pos": 7,
+        "name": "Max Fricke",
+        "pts": 0
+      },
+      {
+        "country": "Poland",
+        "pos": 8,
+        "name": "Kacper Woryna",
+        "pts": 0
+      },
+      {
+        "country": "Latvia",
+        "pos": 9,
+        "name": "Andzejs Lebedevs",
+        "pts": 0
+      },
+      {
+        "country": "Australia",
+        "pos": 10,
+        "name": "Jack Holder",
+        "pts": 0
+      },
+      {
+        "country": "Sweden",
+        "pos": 11,
+        "name": "Fredrik Lindgren",
+        "pts": 0
+      },
+      {
+        "country": "Great Britain",
+        "pos": 12,
+        "name": "Dan Bewley",
+        "pts": 0
+      },
+      {
+        "country": "Poland",
+        "pos": 13,
+        "name": "Maciej Janowski",
+        "pts": 0
+      },
+      {
+        "country": "Sweden",
+        "pos": 14,
+        "name": "Kim Nilsson",
+        "pts": 0
+      },
+      {
+        "country": "Australia",
+        "pos": 15,
+        "name": "Rohan Tungate",
+        "pts": 0
+      }
+    ],
+    "updated": "Pre-Season 2027",
+    "format": "sgp"
+  },
+  "sgb-championship": {
+    "relegationSpots": 0,
+    "title": "2027 Cab Direct Championship",
+    "playoffSpots": 4,
+    "teams": [
+      {
+        "pts": 0,
+        "pos": 1,
+        "d": 0,
+        "f": 0,
+        "w": 0,
+        "name": "Berwick Bandits",
+        "l": 0,
+        "a": 0,
+        "m": 0,
+        "totalPts": 0
+      },
+      {
+        "pts": 0,
+        "pos": 2,
+        "d": 0,
+        "f": 0,
+        "w": 0,
+        "name": "Edinburgh Monarchs",
+        "l": 0,
+        "a": 0,
+        "m": 0,
+        "totalPts": 0
+      },
+      {
+        "pts": 0,
+        "pos": 3,
+        "d": 0,
+        "f": 0,
+        "w": 0,
+        "name": "Glasgow Tigers",
+        "l": 0,
+        "a": 0,
+        "m": 0,
+        "totalPts": 0
+      },
+      {
+        "pts": 0,
+        "pos": 4,
+        "d": 0,
+        "f": 0,
+        "w": 0,
+        "name": "Oxford Cheetahs",
+        "l": 0,
+        "a": 0,
+        "m": 0,
+        "totalPts": 0
+      },
+      {
+        "pts": 0,
+        "pos": 5,
+        "d": 0,
+        "f": 0,
+        "w": 0,
+        "name": "Plymouth Gladiators",
+        "l": 0,
+        "a": 0,
+        "m": 0,
+        "totalPts": 0
+      },
+      {
+        "pts": 0,
+        "pos": 6,
+        "d": 0,
+        "f": 0,
+        "w": 0,
+        "name": "Poole Pirates",
+        "l": 0,
+        "a": 0,
+        "m": 0,
+        "totalPts": 0
+      },
+      {
+        "pts": 0,
+        "pos": 7,
+        "d": 0,
+        "f": 0,
+        "w": 0,
+        "name": "Redcar Bears",
+        "l": 0,
+        "a": 0,
+        "m": 0,
+        "totalPts": 0
+      },
+      {
+        "pts": 0,
+        "pos": 8,
+        "d": 0,
+        "f": 0,
+        "w": 0,
+        "name": "Scunthorpe Scorpions",
+        "l": 0,
+        "a": 0,
+        "m": 0,
+        "totalPts": 0
+      },
+      {
+        "pts": 0,
+        "pos": 9,
+        "d": 0,
+        "f": 0,
+        "w": 0,
+        "name": "Workington Comets",
+        "l": 0,
+        "a": 0,
+        "m": 0,
+        "totalPts": 0
+      }
+    ],
+    "updated": "Pre-Season 2027",
+    "format": "british"
   }
 }
