@@ -9,7 +9,7 @@ tags:
 - news
 - racing
 title: Holder & Tungate In 2027 Aussie Championship
-updatedDate: null
+updatedDate: 
 ---
 
 **Speedway GP duo Jack Holder and Rohan Tungate will race for the 2027 Australian Championship in early January.**
