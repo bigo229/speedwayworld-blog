@@ -28,7 +28,7 @@ tags:
 
 <br>
 
-#### Official Team Scorecards
+## Official Team Scorecards
 
 <br>
 
@@ -36,7 +36,7 @@ tags:
 
 <br>
  
-#### 🏁 SPARTA WROCLAW   (45)
+### 🏁 SPARTA WROCLAW   (45)
 | # | Rider Name | Heat Run History | Total Points |
 | :---: | :--- | :---: | :---: |
 | 9 | **Brady Kurtz** | 3, 3, 3, 1', 3 | **13+1** |
@@ -53,7 +53,7 @@ tags:
 
 <br>
 
-#### 🏁 UNIA LESZNO       (45)
+### 🏁 UNIA LESZNO       (45)
 | # | Rider Name | Heat Run History | Total Points |
 | :---: | :--- | :---: | :---: |
 | 1 | **Grzegorz Zengota** | 2, 2, 0, 0, - | **4** |
@@ -65,9 +65,7 @@ tags:
 | 7 | **Kacper Mania** | 1, T, - | **1** |
 | 8 | **Emil Konieczny** | 0 | **0** |
 
-<br>
-
-#### Heat-by-Heat Race Result Breakdown
+## Heat-by-Heat Race Result Breakdown
 
 * SPARTA WROCLAW (45)
 * (100:80)
@@ -90,7 +88,7 @@ each, followed by Grzegorz Zengota with 6 points and Keynan Rew with 5 points
 
 <br>
 
-#### 🏁 Heat 1
+### 🏁 Heat 1
 
 | Pos | Rider | Team | Points |
 | :--- | :--- | :--- | :--- |
@@ -106,9 +104,7 @@ each, followed by Grzegorz Zengota with 6 points and Keynan Rew with 5 points
 
 > It is worth mentioning that during the presentation it was announced that Maciej Janowski would remain in the colors of BETARD SPARTY Wrocław for the 2027 season.
 
-<br>
-
-#### 🏁 Heat 2
+### 🏁 Heat 2
 
 | Pos | Rider | Team | Points |
 | :--- | :--- | :--- | :--- |
@@ -122,9 +118,7 @@ each, followed by Grzegorz Zengota with 6 points and Keynan Rew with 5 points
 
 > Marcel Kowolik won the start, but he mishandled the first bend, sliding wide, where he couldn't find the speed and dropped to last place. Parnitskyi was far ahead, and a tense battle for points raged between Andersen, Mania, and Kowolik, with Kowolik finishing last.
 
-<br>
-
-#### 🏁 Heat 3
+### 🏁 Heat 3
 
 | Pos | Rider | Team | Points |
 | :--- | :--- | :--- | :--- |
@@ -138,9 +132,7 @@ each, followed by Grzegorz Zengota with 6 points and Keynan Rew with 5 points
 
 > Bewley won the race, but Janusz Kołodziej could have driven with his eyes closed in Wrocław – the Pole picked up speed and passed Bewley. Laguta skillfully blocked Pawlicki. Bewley kept searching for speed to catch Kołodziej, but Kołodziej rode intelligently and didn't let himself be caught.
 
-<br>
-
-#### 🏁 Heat 4
+### 🏁 Heat 4
 
 | Pos | Rider | Team | Points |
 | :--- | :--- | :--- | :--- |
@@ -154,9 +146,7 @@ each, followed by Grzegorz Zengota with 6 points and Keynan Rew with 5 points
 
 > The visitors won the opening round decisively and cruised to a convincing double victory. For now, it's a surprise in Wrocław, with the visitors from Leszno leading by six points. Wrocław can use tactical reserves.
 
-<br>
-
-#### 🏁 Heat 5
+### 🏁 Heat 5
 
 | Pos | Rider | Team | Points |
 | :--- | :--- | :--- | :--- |
@@ -172,9 +162,7 @@ each, followed by Grzegorz Zengota with 6 points and Keynan Rew with 5 points
 
 > The home team had the starting position, but the first corner was approached by the visitors. Bewley, however, was already very quick on the outside and had driven around the entire field. Janowski, meanwhile, had fallen completely behind.
 
-<br>
-
-#### 🏁 Heat 6
+### 🏁 Heat 6
 
 | Pos | Rider | Team | Points |
 | :--- | :--- | :--- | :--- |
@@ -190,9 +178,7 @@ each, followed by Grzegorz Zengota with 6 points and Keynan Rew with 5 points
 
 > Laguta won the start, but Zengot was gaining momentum on the outside, and Laguta had to forcefully block him. After that, the field fell apart. Another draw.
 
-<br>
-
-#### 🏁 Heat 7
+### 🏁 Heat 7
 
 | Pos | Rider | Team | Points |
 | :--- | :--- | :--- | :--- |
@@ -217,9 +203,7 @@ each, followed by Grzegorz Zengota with 6 points and Keynan Rew with 5 points
 
 > Laguta won the start, but his bike almost stalled, leaving him far behind the rest of the field. Kurtz, however, managed to outshine Pawlicki, and Sparta won the team race for the first time in this match.
 
-<br>
-
-#### 🏁 Heat 8
+### 🏁 Heat 8
 
 | Pos | Rider | Team | Points |
 | :--- | :--- | :--- | :--- |
@@ -233,9 +217,7 @@ each, followed by Grzegorz Zengota with 6 points and Keynan Rew with 5 points
 
 > He won the start from pole position for Lagut and raced to the finish line for three points, although he couldn't afford to make any mistakes, as Cook and Rew. Andersen were already waiting behind him.
 
-<br>
-
-#### 🏁 Heat 9
+### 🏁 Heat 9
 
 | Pos | Rider | Team | Points |
 | :--- | :--- | :--- | :--- |
@@ -249,9 +231,7 @@ each, followed by Grzegorz Zengota with 6 points and Keynan Rew with 5 points
 
 > Heat 9, and Kowolik finally got the speed he'd been hoping for! Kurtz won the start, and Kowolik pushed himself so hard on the wide open field that he quickly caught up. Kołodziej's attacks didn't impress the Sparta junior. The Wrocław team evened the score!
 
-<br>
-
-#### 🏁 Heat 10
+### 🏁 Heat 10
 
 | Pos | Rider | Team | Points |
 | :--- | :--- | :--- | :--- |
@@ -267,9 +247,7 @@ each, followed by Grzegorz Zengota with 6 points and Keynan Rew with 5 points
 
 > BETARD SPARTA Wrocław takes the lead in this match for the first time and this result of this run means that the Wrocław team is in the final of the PGE Ekstraliga!
 
-<br>
-
-#### 🏁 Heat 11
+### 🏁 Heat 11
 
 | Pos | Rider | Team | Points |
 | :--- | :--- | :--- | :--- |
@@ -283,9 +261,7 @@ each, followed by Grzegorz Zengota with 6 points and Keynan Rew with 5 points
 
 > The visitors had the start, but the Wrocław team dealt with Zengota and launched a fierce attack on the leader, Rew. However, he fended off attacks from both sides, as both Kurtz and Bewley attacked the visiting rider fiercely. However, they couldn't snatch victory from him.
 
-<br>
-
-#### 🏁 Heat 12
+### 🏁 Heat 12
 
 | Pos | Rider | Team | Points |
 | :--- | :--- | :--- | :--- |
@@ -299,9 +275,7 @@ each, followed by Grzegorz Zengota with 6 points and Keynan Rew with 5 points
 
 > The visitors had the start, but the Wrocław team dealt with Zengota and launched a fierce attack on the leader, Rew. However, he fended off attacks from both sides, as both Kurtz and Bewley attacked the visiting rider fiercely. However, they couldn't snatch victory from him.
 
-<br>
-
-#### 🏁 Heat 13
+### 🏁 Heat 13
 
 | Pos | Rider | Team | Points |
 | :--- | :--- | :--- | :--- |
@@ -317,9 +291,7 @@ each, followed by Grzegorz Zengota with 6 points and Keynan Rew with 5 points
 
 > The visitors decisively won the opening period and took a two-goal lead, which they never relinquished. Laguta searched for various avenues, but to no avail.
 
-<br>
-
-#### 🏁 Heat 14
+### 🏁 Heat 14
 
 | Pos | Rider | Team | Points |
 | :--- | :--- | :--- | :--- |
@@ -333,9 +305,7 @@ each, followed by Grzegorz Zengota with 6 points and Keynan Rew with 5 points
 
 > Once again, the visitors won the race, escaping from the line to the Wrocław team. Janowski struggled but couldn't find the speed. FOGO UNIA Leszno is one step closer to victory in Wrocław!
 
-<br>
-
-#### 🏁 Heat 15
+### 🏁 Heat 15
 
 | Pos | Rider | Team | Points |
 | :--- | :--- | :--- | :--- |
@@ -348,6 +318,7 @@ each, followed by Grzegorz Zengota with 6 points and Keynan Rew with 5 points
 * **Final Match Score:** Wrocław 45 – 45 Leszno
 
 > The Wrocław team saved the best for last – a dynamo start by the Kurtz-Bewley pair. The Englishman still had to power his bike wide to get around his rivals, but he did it perfectly. A draw in the second leg of the PGE Ekstraliga semifinal.
+* 
 
 ***
 
