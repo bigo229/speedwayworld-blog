@@ -2,7 +2,7 @@
 title: Britsh ROWE Motor Oil Premiership Winners (2026)
 author: SpeedwayWorld WebTeam
 description: BELLE VUE ACES SECURE PREMIERSHIP TITLE GLORY
-heroImage: /images/blog/league-tables/standings-hero-scaled.jpg
+heroImage: /images/blog/league-tables/speedway-standings-hero-scaled.jpg
 pubDate: '2026-10-17'
 tags:
 - news
