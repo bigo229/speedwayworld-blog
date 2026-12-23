@@ -2,7 +2,7 @@
 title: British Cab Direct Championship Winners (2026)
 author: SpeedwayWorld WebTeam
 description: POOLE have retained the Cab Direct Championship after a dramatic conclusion to the Grand Final against Scunthorpe.
-heroImage: /images/blog/league-tables/standings-hero-scaled.jpg
+heroImage: /images/blog/league-tables/speedway-standings-hero-scaled.jpg
 pubDate: '2026-10-08'
 tags:
 - news
