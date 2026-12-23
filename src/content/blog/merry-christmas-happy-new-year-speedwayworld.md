@@ -16,6 +16,7 @@ category: Updates
 ![Speedway bikes racing under stadium floodlights during the winter off-season](/images/blog/speedwayworld-christmas-2026.jpg)
 
 Merry Christmas and a Happy New Year to everyone following **SpeedwayWorld**! 
+
 With the winter off-season in full swing and the shale settling until spring, we wanted to take a moment to thank you for reading, sharing race reports, and keeping up with the sport alongside us throughout 2026.
 
 ## Looking Back on 2026
