@@ -33,7 +33,7 @@ We may be counting down the days until the tapes rise again, but there is plenty
 
 1. **More race nights:** Full results, scorers, and championship tables across the major leagues and FIM events.
 2. **Pre-season build-up:** Team news, roster moves, and early-season fixtures as soon as they drop.
-3. **Trackside stories:** [Optional: Add any personal plans, like tracks you hope to visit in 2027]
+3. **Trackside stories:** Planning to visit more tracks up & down the UK in 2027.
 
 ## Season's Greetings
 
