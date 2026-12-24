@@ -1,7 +1,6 @@
 ---
 title: Douglas Called Up For Fim Oceania Championship At Gillman
 author: SpeedwayWorld WebTeam
-category: FIM
 description: FIM Speedway World Cup winner Ryan Douglas will fight for a spot in the
   Speedway GP qualifiers after making a late entry into the FIM Oceania Champ...
 heroImage: /images/blog/Designing_FIM_Speedway_promotion-scaled.jpg
