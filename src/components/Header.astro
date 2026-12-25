@@ -62,15 +62,15 @@ import HeaderLink from './HeaderLink.astro';
 	}
 	.site-header nav {
 		display: flex;
-		align-items: center;
+		align-items: flex-start; /* Aligns items toward the top instead of vertical center */
 		justify-content: space-between;
 		gap: 0.75rem;
-		padding: 1rem;
+		padding: 0.65rem 1rem 0.9rem; /* Slightly tighter top padding lifts the row higher */
 		max-width: 1200px;
 		margin: 0 auto;
 	}
 	.site-header h2 {
-		margin: 0;
+		margin: 0.25rem 0 0;
 		font-size: 1.1rem;
 	}
 	.site-header h2 a {
@@ -82,10 +82,11 @@ import HeaderLink from './HeaderLink.astro';
 		display: flex;
 		gap: 0.5rem;
 		flex-wrap: wrap;
+		margin-top: 0.15rem;
 	}
 	.site-header .internal-links a {
 		color: rgb(var(--gray-dark));
-		padding: 0.4em 0.6em;
+		padding: 0.3em 0.6em 0.45em;
 		border-bottom: 3px solid transparent;
 		text-decoration: none;
 		font-weight: 500;
@@ -97,16 +98,21 @@ import HeaderLink from './HeaderLink.astro';
 	.header-actions {
 		display: flex;
 		align-items: center;
-		gap: 0.75rem;
+		gap: 0.6rem;
+		margin-top: -0.1rem; /* Pulls the snow toggle & icons slightly higher */
 	}
 	.site-header .social-links,
 	.site-header .social-links a {
 		display: flex;
 		align-items: center;
 	}
+	.site-header .social-links svg {
+		width: 24px; /* Slightly sleeker than 32px so it sits higher and matches the pill height */
+		height: 24px;
+	}
 	.site-header .social-links a {
 		color: rgb(var(--gray));
-		margin-left: 0.5rem;
+		margin-left: 0.45rem;
 	}
 	.site-header .social-links a:hover {
 		color: rgb(var(--gray-dark));
