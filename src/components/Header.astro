@@ -43,6 +43,34 @@ import HeaderLink from './HeaderLink.astro';
 				>
 			</a>
 		</div>
+		<!-- Inside your <nav> in src/components/Header.astro -->
+<button id="snow-toggle" type="button" aria-pressed="true" hidden>
+	❄️ Snow: On
+</button>
+
+<style>
+	#snow-toggle {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.3rem;
+		padding: 0.35rem 0.75rem;
+		border-radius: 999px;
+		border: 1px solid rgba(148, 163, 184, 0.4);
+		background: transparent;
+		color: inherit;
+		font-size: 0.85rem;
+		font-weight: 600;
+		cursor: pointer;
+		transition: background 0.15s, border-color 0.15s;
+	}
+	#snow-toggle[hidden] {
+		display: none;
+	}
+	#snow-toggle:hover {
+		background: rgba(148, 163, 184, 0.15);
+	}
+</style>
+
 	</nav>
 </header>
 <style>
