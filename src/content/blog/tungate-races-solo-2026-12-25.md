@@ -21,7 +21,7 @@ Tungate Races Solo
 
 For some riders, making the transition from league speedway to racing as an individual in the SGP series can be tough, as it’s every rider for themselves with no teammates to bounce ideas off and only a crew of mechanics to offer support and advice.
 
-But two-time Australian champion Tungate believes it suits him better. The 36-year-old said: “I think it’s a little bit different when you are riding individually. You are more focused on yourself. We do this in the Australian Championship, and I quite enjoy that as well.
+>But two-time Australian champion Tungate believes it suits him better. The 36-year-old said: “I think it’s a little bit different when you are riding individually. You are more focused on yourself. We do this in the Australian Championship, and I quite enjoy that as well.
 
 >“If I can find my feet, it should be good. I’m just trying to prepare the best I can. Fitness-wise, I will definitely be well prepared. I just need to work on myself and prepare myself mentally and physically the best I can and just enjoy it.
 
