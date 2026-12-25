@@ -195,10 +195,12 @@ const archives = groupByMonth(allPosts);
 		};
 
 		const updateButtonUI = () => {
-			toggleBtn.textContent = isRunning ? '❄️ Snow: On' : '❄️ Snow: Off';
-			toggleBtn.setAttribute('aria-pressed', String(isRunning));
-			canvas.style.display = isRunning ? 'block' : 'none';
-		};
+	toggleBtn.hidden = false; // Reveals the button inside <Header /> on the homepage
+	toggleBtn.textContent = isRunning ? '❄️ Snow: On' : '❄️ Snow: Off';
+	toggleBtn.setAttribute('aria-pressed', String(isRunning));
+	canvas.style.display = isRunning ? 'block' : 'none';
+};
+
 
 		const render = () => {
 			if (!isRunning) return;
