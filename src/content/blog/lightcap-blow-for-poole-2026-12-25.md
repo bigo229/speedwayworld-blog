@@ -2,7 +2,7 @@
 title: Lightcap Blow For Poole
 author: SpeedwayWorld WebTeam
 description: POOLE have been rocked by the news that American racer Slater Lightcap has elected not to return 
-to race in Europe next season.
+to race in Europe next season
 pubDate: '2026-12-08'
 tags:
 - news
