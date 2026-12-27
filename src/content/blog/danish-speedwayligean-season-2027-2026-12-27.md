@@ -33,7 +33,7 @@ Location:
 
 ### Fixture:
 
-Nordjysk Elite Speedway v Team Fjelsted Speedway 
+#### Nordjysk Elite Speedway v Team Fjelsted Speedway 
 
 Date:
 
@@ -51,7 +51,7 @@ Location:
 
 ### Fixture:
 
-South Jutland Elite Speedway v Esbjerg Vikings
+#### South Jutland Elite Speedway v Esbjerg Vikings
 
 Date:
 
@@ -70,7 +70,7 @@ Location:
 
 ### Fixture:
 
- Region Varde Elite Sports v Slangerup Speedway
+ #### Region Varde Elite Sports v Slangerup Speedway
 
 Date:
 
