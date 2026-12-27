@@ -13,31 +13,36 @@ category: "DMU Speedwayligean"
 
 <style>
   .fixture-card {
-    background-color: #161b22;
-    border-left: 4px solid #e11d48; /* Speedway racing red accent */
+    background: linear-gradient(var(--gray-gradient)) no-repeat;
+    color: rgb(var(--gray));
+    border: 1px solid rgba(var(--gray), 0.25);
+    border-left: 4px solid var(--accent);
     border-radius: 8px;
     padding: 16px 20px;
     margin-bottom: 20px;
-    color: #f3f4f6;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
   }
   .fixture-card h4 {
     margin-top: 0;
     margin-bottom: 12px;
-    color: #ffffff;
+    color: rgb(var(--gray-dark));
     font-size: 1.2rem;
+    font-weight: 700;
   }
   .fixture-meta {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-    gap: 10px;
+    gap: 12px;
     font-size: 0.95rem;
-    color: #d1d5db;
+    color: rgb(var(--gray-dark));
   }
   .fixture-meta strong {
-    color: #9ca3af;
     display: block;
-    font-size: 0.8rem;
+    font-size: 0.75rem;
     text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: rgb(var(--gray));
+    margin-bottom: 2px;
   }
 </style>
 
