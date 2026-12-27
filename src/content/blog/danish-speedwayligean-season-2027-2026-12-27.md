@@ -1,21 +1,20 @@
 ---
-title: Danish Speedwayligean Season 2027
-author: SpeedwayWorld WebTeam
-description: UPCOMING FIXTURES 2027
+title: "Danish Speedwayligean Season 2027"
+pubDate: "2026-12-27"
+author: "SpeedwayWorld WebTeam"
 heroImage: /images/blog/league-tables/speedwayligean-league-table-scaled.jpg
-pubDate: '2026-12-27'
 tags:
-- DMU
-- news
-- Danish
-category: DMU Speedwayligean
+  - "DMU"
+  - "news"
+  - "Danish"
+category: "DMU Speedwayligean"
 ---
 
 ## UPCOMING FIXTURES 2027
 
-Fixture:
+### Fixture:
 
-Holsted Tigers v GSK League
+Holsted Tigers – GSK League
 
 Date:
 
@@ -29,8 +28,10 @@ Location:
 
     Moldow Speedway arena
     Hedevejen 1, 6670 Holsted
+
 ---
-Fixture:
+
+### Fixture:
 
 Nordjysk Elite Speedway v Team Fjelsted Speedway 
 
@@ -47,7 +48,8 @@ Location:
     Brovst Speedway Center
     Over Søen 12, 9460 Brovst 
 ---
-Fixture:
+
+### Fixture:
 
 South Jutland Elite Speedway v Esbjerg Vikings
 
@@ -63,8 +65,10 @@ Location:
 
     Vojens Speedway Center
     Tinglykke 9, 6500 Vojens
+
 ---
-Fixture:
+
+### Fixture:
 
  Region Varde Elite Sports v Slangerup Speedway
 
@@ -85,4 +89,4 @@ Location:
 
 *News and Image Credits:*
 
-* Content courtesy of [SPEEDWAYLIGAEN.DK](https://speedwayligaen.dk/loebskalender/)
+* Content courtesy of [SPEEDWAYLIGAEN.DK](https://speedwayligaen.dk/loebskalender//)
