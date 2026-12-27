@@ -2,6 +2,7 @@
 title: "Danish Speedwayligean Season 2027"
 pubDate: "2026-12-27"
 author: "SpeedwayWorld WebTeam"
+description: "Official upcoming fixtures for Danish Speedwayligean Season 2027."
 heroImage: /images/blog/league-tables/speedwayligean-league-table-scaled.jpg
 tags:
   - "DMU"
