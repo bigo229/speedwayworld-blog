@@ -14,7 +14,7 @@ category: "DMU Speedwayligean"
 
 ### Fixture:
 
-Holsted Tigers – GSK League
+Holsted Tigers v GSK League
 
 Date:
 
