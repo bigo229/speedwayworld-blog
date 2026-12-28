@@ -8,7 +8,7 @@ author: "SpeedwayWorld WebTeam"
 tags:
   - "news"
   - "svemo"
-  - "Eliteserien Speedway"
+  - "Eliteserien"
 category: "Eliteserien Speedway"
 ---
 
