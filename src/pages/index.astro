@@ -7,9 +7,12 @@ import Header from '../components/Header.astro';
 import { SITE_TITLE } from '../consts';
 import { getCollection } from 'astro:content';
 
-const allPosts = (await getCollection('blog')).sort(
-	(a, b) => new Date(b.data.pubDate).getTime() - new Date(a.data.pubDate).getTime()
-);
+const allPosts = (await getCollection('blog')).sort((a, b) => {
+	const timeA = a.data.pubDate ? new Date(a.data.pubDate).getTime() : 0;
+	const timeB = b.data.pubDate ? new Date(b.data.pubDate).getTime() : 0;
+	return (isNaN(timeB) ? 0 : timeB) - (isNaN(timeA) ? 0 : timeA);
+});
+
 
 // Show the 10 most recent posts chronologically on page 1
 const posts = allPosts.slice(0, 10);
