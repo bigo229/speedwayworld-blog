@@ -1,4 +1,3 @@
-
 ---
 title: "Swedish Eliteserien Speedway Season 2027"
 pubDate: "2026-12-28"
