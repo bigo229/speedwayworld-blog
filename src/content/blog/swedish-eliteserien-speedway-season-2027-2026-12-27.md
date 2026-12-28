@@ -1,7 +1,7 @@
 
 ---
 title: "Swedish Eliteserien Speedway Season 2027"
-pubDate: "2026-12-27"
+pubDate: "2026-12-28"
 description: "Official upcoming fixtures for Swedish Eliteserien Speedway Season 2027."
 heroImage: "/images/blog/league-tables/Speedway-league-table-bauhaus-scaled.jpg"
 author: "SpeedwayWorld WebTeam"
