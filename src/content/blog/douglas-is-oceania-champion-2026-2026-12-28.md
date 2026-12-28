@@ -10,6 +10,8 @@ tags:
 category: FIM
 ---
 
+## DOUGLAS IS OCEANIA CHAMPION 2026
+
 **LEICESTER No.1 Ryan Douglas enjoyed a big weekend win at Gillman as he triumphed in the FIM Oceania Championship.**
 
 ![DOUGLAS IS OCEANIA CHAMPION 2026](/images/blog/fim_oceania26-scaled.jpg)
