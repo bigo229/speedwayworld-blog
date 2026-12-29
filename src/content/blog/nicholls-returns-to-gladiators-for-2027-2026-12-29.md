@@ -2,7 +2,7 @@
 title: Nicholls Returns To Gladiators For 2027
 author: SpeedwayWorld WebTeam
 description: Nicholls Returns To Gladiators For 2027
-heroImage: /images/blog/league-tables/standings-hero-scaled.jpg
+heroImage: /images/blog/league-tables/speedway-standings-hero-scaled.jpg
 pubDate: '2026-12-27'
 tags:
 - news
