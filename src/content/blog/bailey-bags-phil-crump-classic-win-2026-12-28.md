@@ -34,4 +34,4 @@ The stars return to Mildura's Olympic Park on January 2 for the opening round of
 
 * Content courtesy of [FIMSPEEDWAY.COM](https://fimspeedway.com/news/bailey-bags-phil-crump-classic-win/)
 * Cover Photo via [FIMSPEEDWAY.COM](https://fimspeedway.com/)
-* Bailey Photo via [FIMSPEEDWAY.COM(https://eventrack-1.ams3.digitaloceanspaces.com/staging/643742/conversions/26SoN2PragueMeeting_BaileyMcDiarmidCairnsHarison1-large.jpg
+* Bailey Photo via [FIMSPEEDWAY.COM](https://eventrack-1.ams3.digitaloceanspaces.com/staging/643742/conversions/26SoN2PragueMeeting_BaileyMcDiarmidCairnsHarison1-large.jpg
