@@ -13,76 +13,43 @@ category: "DMU Speedwayligean"
 
 ## UPCOMING FIXTURES 2027
 
-Fixture:
+<div class="fixture-card">
+  <h4>Holsted Tigers v GSK League</h4>
+  <div class="fixture-meta">
+    <div><strong>Date</strong> Apr 21, 2027</div>
+    <div><strong>Time</strong> 18:30 - 20:30</div>
+    <div><strong>Location</strong> Moldow Speedway arena<br>Hedevejen 1, 6670 Holsted</div>
+  </div>
+</div>
 
-Holsted Tigers – GSK League
+<div class="fixture-card">
+  <h4>Nordjysk Elite Speedway v Team Fjelsted Speedway</h4>
+  <div class="fixture-meta">
+    <div><strong>Date</strong> Apr 21, 2027</div>
+    <div><strong>Time</strong> 18:30 - 20:30</div>
+    <div><strong>Location</strong> Brovst Speedway Center<br>Over Søen 12, 9460 Brovst</div>
+  </div>
+</div>
 
-Date:
+<div class="fixture-card">
+  <h4>South Jutland Elite Speedway v Esbjerg Vikings</h4>
+  <div class="fixture-meta">
+    <div><strong>Date</strong> Apr 21, 2027</div>
+    <div><strong>Time</strong> 19:00 - 21:00</div>
+    <div><strong>Location</strong> Vojens Speedway Center<br>Tinglykke 9, 6500 Vojens</div>
+  </div>
+</div>
 
-    Apr 21, 2027 
-
-Time:
-
-    18:30 - 20:30 
-
-Location:
-
-    Moldow Speedway arena
-    Hedevejen 1, 6670 Holsted
----
-Fixture:
-
-Nordjysk Elite Speedway v Team Fjelsted Speedway 
-
-Date:
-
-    Apr 21, 2027 
-
-Time:
-
-    18:30 - 20:30   
-
-Location:
-
-    Brovst Speedway Center
-    Over Søen 12, 9460 Brovst 
----
-Fixture:
-
-South Jutland Elite Speedway v Esbjerg Vikings
-
-Date:
-
-    Apr 21, 2027 
-
-Time:
-
-    19:00 - 21:00 
-
-Location:
-
-    Vojens Speedway Center
-    Tinglykke 9, 6500 Vojens
----
-Fixture:
-
- Region Varde Elite Sports v Slangerup Speedway
-
-Date:
-
-    Apr 21, 2027 
-
-Time:
-
-    19:00 - 21:00 
-
-Location:
-
-    Varde Motor Arena
-    Hennevej 30, 6855 Outrup
+<div class="fixture-card">
+  <h4>Region Varde Elite Sports v Slangerup Speedway</h4>
+  <div class="fixture-meta">
+    <div><strong>Date</strong> Apr 21, 2027</div>
+    <div><strong>Time</strong> 19:00 - 21:00</div>
+    <div><strong>Location</strong> Varde Motor Arena<br>Hennevej 30, 6855 Outrup</div>
+  </div>
+</div>
 
 ***
 
 *News and Image Credits:*
-
-* Content courtesy of [SPEEDWAYLIGAEN.DK](https://speedwayligaen.dk/loebskalender//)
+* Content courtesy of [SPEEDWAYLIGAEN.DK](https://speedwayligaen.dk/loebskalender/)
