@@ -1,7 +1,7 @@
 ---
-title: Bailey Wins Phil Crump Classic Win
+title: Bailey Wins Phil Crump Classic 
 author: SpeedwayWorld WebTeam
-description: BAILEY WINS PHIL CRUMP CLASSIC WIN
+description: BAILEY WINS PHIL CRUMP CLASSIC 
 heroImage: /images/blog/Designing_FIM_Speedway_promotion-scaled.jpg
 pubDate: '2026-12-28'
 tags:
@@ -11,12 +11,12 @@ tags:
 category: FIM Speedway
 ---
 
-## BAILEY WINS PHIL CRUMP CLASSIC WIN
+## BAILEY WINS PHIL CRUMP CLASSIC 
 
 **Australian sensation Beau Bailey continued his stellar season Down Under by fending off Speedway GP star Jack Holder to win the Phil Crump Classic in Mildura on Monday.**
 
-![BAILEY WINS PHIL CRUMP CLASSIC WIN](/images/blog/26SoN2PragueMeeting_BaileyMcDiarmidCairnsHarison1-large-scaled.jpg)
-BAILEY WINS PHIL CRUMP CLASSIC WIN
+![BAILEY WINS PHIL CRUMP CLASSIC](/images/blog/26SoN2PragueMeeting_BaileyMcDiarmidCairnsHarison1-large-scaled.jpg)
+BAILEY WINS PHIL CRUMP CLASSIC 
 
 Bailey dropped just one point over five rides to blaze straight through to the final on 14. He then showed huge composure to win the final under immense pressure from Holder, who slipped off on turn three on the penultimate lap as he tried to hunt down the 2026 SGP2 star.
 
