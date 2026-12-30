@@ -164,38 +164,61 @@ import LeagueTable from '../components/LeagueTable.astro';
 		<Footer />
 
 		<script>
-			const seasonButtons = document.querySelectorAll('.season-btn');
-			const leagueButtons = document.querySelectorAll('.tab-btn');
-			const sections = document.querySelectorAll('.table-section');
+	const seasonButtons = document.querySelectorAll('.season-btn');
+	const leagueButtons = document.querySelectorAll('.tab-btn');
+	const sections = document.querySelectorAll('.table-section');
 
-			let activeSeason = '2027';
-			let activeLeague = 'all';
+	let activeSeason = '2027';
+	let activeLeague = 'all';
 
-			const filterTables = () => {
-				sections.forEach((sec) => {
-					const matchesSeason = sec.getAttribute('data-season') === activeSeason;
-					const matchesLeague = activeLeague === 'all' || sec.getAttribute('data-league') === activeLeague;
-					sec.classList.toggle('hidden', !(matchesSeason && matchesLeague));
-				});
-			};
+	const updateVisibleTabs = () => {
+		const availableLeagues = new Set(
+			[...sections]
+				.filter((sec) => sec.getAttribute('data-season') === activeSeason)
+				.map((sec) => sec.getAttribute('data-league'))
+		);
 
-			seasonButtons.forEach((btn) => {
-				btn.addEventListener('click', () => {
-					activeSeason = btn.getAttribute('data-season') || '2027';
-					seasonButtons.forEach((b) => b.classList.remove('active'));
-					btn.classList.add('active');
-					filterTables();
-				});
-			});
+		leagueButtons.forEach((btn) => {
+			const filter = btn.getAttribute('data-filter') || 'all';
+			const isAvailable = filter === 'all' || availableLeagues.has(filter);
+			btn.style.display = isAvailable ? '' : 'none';
 
-			leagueButtons.forEach((btn) => {
-				btn.addEventListener('click', () => {
-					activeLeague = btn.getAttribute('data-filter') || 'all';
-					leagueButtons.forEach((b) => b.classList.remove('active'));
-					btn.classList.add('active');
-					filterTables();
-				});
-			});
-		</script>
+			if (!isAvailable && activeLeague === filter) {
+				activeLeague = 'all';
+				leagueButtons.forEach((b) => b.classList.remove('active'));
+				document.querySelector('.tab-btn[data-filter="all"]')?.classList.add('active');
+			}
+		});
+	};
+
+	const filterTables = () => {
+		updateVisibleTabs();
+		sections.forEach((sec) => {
+			const matchesSeason = sec.getAttribute('data-season') === activeSeason;
+			const matchesLeague = activeLeague === 'all' || sec.getAttribute('data-league') === activeLeague;
+			sec.classList.toggle('hidden', !(matchesSeason && matchesLeague));
+		});
+	};
+
+	seasonButtons.forEach((btn) => {
+		btn.addEventListener('click', () => {
+			activeSeason = btn.getAttribute('data-season') || '2027';
+			seasonButtons.forEach((b) => b.classList.remove('active'));
+			btn.classList.add('active');
+			filterTables();
+		});
+	});
+
+	leagueButtons.forEach((btn) => {
+		btn.addEventListener('click', () => {
+			activeLeague = btn.getAttribute('data-filter') || 'all';
+			leagueButtons.forEach((b) => b.classList.remove('active'));
+			btn.classList.add('active');
+			filterTables();
+		});
+	});
+
+	filterTables();
+</script>
 	</body>
 </html>
