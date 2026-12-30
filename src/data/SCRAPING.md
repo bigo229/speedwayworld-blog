@@ -1,36 +1,18 @@
-# Speedway Standings Scraper Snippets (2027)
-
-Open the official standings URL in Chrome or Firefox, press **F12 → Console** (type `allow pasting` first if prompted), and paste the **Universal Auto-Detect Snippet** below.
-
-## Official Standings URLs
-
-* `pge-ekstraliga`: `https://ekstraliga.pl`
-* `sgb-premiership`: `https://britishspeedway.co.uk`
-* `sgb-championship`: `https://britishspeedway.co.uk`
-* `speedwayligaen`: `https://speedwayligaen.dk`
-* `elitserien`: `https://svemo.se` *(Speedway → Elitserien → Tabell)*
-* `sgp`: `https://fimspeedway.com` *(Select 2027)*
-
----
-
-## Universal Auto-Detect Console Snippet (All Leagues)
-
-```javascript
 (() => {
   const host = location.hostname;
   const toInt = (s) => parseInt((s || '0').replace(/[^\d-]/g, ''), 10) || 0;
   let teams = [];
 
-  // 1. POLISH PGE EKSTRALIGA (ekstraliga.pl)
+  // 1. POLISH PGE EKSTRALIGA (ekstraliga.pl/se/tabela/pgee/2027)
   if (host.includes('ekstraliga.pl')) {
     const divs = [...document.querySelectorAll('div')].filter((el) => {
       const lines = el.innerText.split('\n').map((s) => s.trim()).filter(Boolean);
-      return lines.length >= 9 && lines.length <= 12 && /^\d+\.\$/.test(lines[0]) && el.querySelector('img');
+      return lines.length >= 9 && lines.length <= 12 && /^\d+\.$/.test(lines[0]) && el.querySelector('img');
     });
     const rows = divs.filter((el) => !divs.some((other) => other !== el && el.contains(other)));
     teams = rows.map((el, i) => {
       const l = el.innerText.split('\n').map((s) => s.trim()).filter(Boolean);
-      const nums = l.slice(2).filter((v) => /^-?\d+\$/.test(v));
+      const nums = l.slice(2).filter((v) => /^-?\d+$/.test(v));
       return {
         pos: toInt(l[0]) || i + 1,
         name: l[1].replace(/\s+/g, ' '),
@@ -49,7 +31,7 @@ Open the official standings URL in Chrome or Firefox, press **F12 → Console** 
   else if (host.includes('britishspeedway.co.uk')) {
     const rows = [...(document.querySelector('table')?.querySelectorAll('tr') || [])]
       .map((tr) => [...tr.querySelectorAll('td')].map((td) => td.innerText.trim()))
-      .filter((c) => c.length >= 14 && /^\d+\$/.test(c[0]));
+      .filter((c) => c.length >= 14 && /^\d+$/.test(c[0]));
     teams = rows.map((c, i) => ({
       pos: toInt(c[0]) || i + 1,
       name: c[1].replace(/\s+/g, ' '),
@@ -117,7 +99,7 @@ Open the official standings URL in Chrome or Firefox, press **F12 → Console** 
       const hasFlag = [...el.querySelectorAll('img')].some((img) => img.src.startsWith('data:image/svg+xml'));
       if (!hasFlag) return false;
       const lines = el.innerText.split('\n').map((s) => s.trim()).filter(Boolean);
-      return lines.length >= 4 && lines.length <= 25 && /^\d+\$/.test(lines[0]) && /^[A-Za-zÀ-ž]/.test(lines[1]);
+      return lines.length >= 4 && lines.length <= 25 && /^\d+$/.test(lines[0]) && /^[A-Za-zÀ-ž]/.test(lines[1]);
     });
     const rows = candidates.filter((el) => !candidates.some((other) => other !== el && el.contains(other)));
     teams = rows.map((row, i) => {
@@ -135,11 +117,11 @@ Open the official standings URL in Chrome or Firefox, press **F12 → Console** 
   else {
     let rows = [...document.querySelectorAll('table tr')]
       .map((tr) => [...tr.querySelectorAll('td')].map((td) => td.innerText.trim()))
-      .filter((c) => c.length >= 6 && /^\d+\.?\$/.test(c[0]));
+      .filter((c) => c.length >= 6 && /^\d+\.?$/.test(c[0]));
     if (rows.length === 0) {
       const divs = [...document.querySelectorAll('main div, section div')].filter((el) => {
         const lines = el.innerText.split('\n').map((s) => s.trim()).filter(Boolean);
-        return lines.length >= 6 && lines.length <= 12 && /^\d+\.?\$/.test(lines[0]) && /^[A-Za-zÅÄÖ]/.test(lines[1]);
+        return lines.length >= 6 && lines.length <= 12 && /^\d+\.?$/.test(lines[0]) && /^[A-Za-zÅÄÖ]/.test(lines[1]);
       });
       rows = divs
         .filter((el) => !divs.some((other) => other !== el && el.contains(other)))
@@ -164,4 +146,3 @@ Open the official standings URL in Chrome or Firefox, press **F12 → Console** 
   else navigator.clipboard?.writeText(out);
   console.log(`Copied ${teams.length} entries from ${host}!`);
 })();
-```
