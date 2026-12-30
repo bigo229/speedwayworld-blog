@@ -394,3 +394,35 @@
     "format": "british"
   }
 }
+{
+  "elitserien": {
+    "name": "Swedish Elitserien (BAUHAUS-ligan)",
+    "country": "Sweden",
+    "season": 2027,
+    "standings": [
+      { "pos": 1, "team": "Dackarna", "p": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "pts": 0 },
+      { "pos": 2, "team": "Indianerna", "p": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "pts": 0 },
+      { "pos": 3, "team": "Lejonen", "p": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "pts": 0 },
+      { "pos": 4, "team": "Piraterna", "p": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "pts": 0 },
+      { "pos": 5, "team": "Rospiggarna", "p": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "pts": 0 },
+      { "pos": 6, "team": "Smederna", "p": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "pts": 0 },
+      { "pos": 7, "team": "Vargarna", "p": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "pts": 0 },
+      { "pos": 8, "team": "Västervik", "p": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "pts": 0 }
+    ]
+  },
+  "speedwayligaen": {
+    "name": "Danish SpeedwayLigaen",
+    "country": "Denmark",
+    "season": 2027,
+    "standings": [
+      { "pos": 1, "team": "Esbjerg Vikings", "p": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "pts": 0 },
+      { "pos": 2, "team": "Grindsted", "p": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "pts": 0 },
+      { "pos": 3, "team": "Holsted Tigers", "p": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "pts": 0 },
+      { "pos": 4, "team": "Nordjysk Elite Speedway", "p": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "pts": 0 },
+      { "pos": 5, "team": "Region Varde Elitesport", "p": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "pts": 0 },
+      { "pos": 6, "team": "Slangerup", "p": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "pts": 0 },
+      { "pos": 7, "team": "Sønderjylland Elite Speedway", "p": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "pts": 0 },
+      { "pos": 8, "team": "Team Fjelsted", "p": 0, "w": 0, "d": 0, "l": 0, "bp": 0, "pts": 0 }
+    ]
+  }
+}
