@@ -107,14 +107,16 @@ import LeagueTable from '../components/LeagueTable.astro';
 						<button class="season-btn active" data-season="2027" type="button">2027 Season</button>
 					</div>
 				</div>
-
-				<div class="league-tabs" role="tablist" aria-label="Filter league standings">
-					<button class="tab-btn active" data-filter="all" type="button">All Tables</button>
-					<button class="tab-btn" data-filter="pge-ekstraliga" type="button">🇵🇱 PGE Ekstraliga</button>
-					<button class="tab-btn" data-filter="sgb-premiership" type="button">🇬🇧 SGB Premiership</button>
-					<button class="tab-btn" data-filter="sgb-championship" type="button">🇬🇧 SGB Championship</button>
-					<button class="tab-btn" data-filter="sgp" type="button">🏆 SGP World Championship</button>
-				</div>
+                <!-- Inside <div class="league-tabs" ...> -->
+                <div class="league-tabs" role="tablist" aria-label="Filter league standings">
+	            <button class="tab-btn active" data-filter="all" type="button">All Tables</button>
+	            <button class="tab-btn" data-filter="pge-ekstraliga" type="button">🇵🇱 PGE Ekstraliga</button>
+	            <button class="tab-btn" data-filter="sgb-premiership" type="button">🇬🇧 SGB Premiership</button>
+	            <button class="tab-btn" data-filter="sgb-championship" type="button">🇬🇧 SGB Championship</button>
+	            <button class="tab-btn" data-filter="elitserien" type="button">🇸🇪 Swedish Elitserien</button>
+	            <button class="tab-btn" data-filter="speedwayligaen" type="button">🇩🇰 Danish SpeedwayLigaen</button>
+	            <button class="tab-btn" data-filter="sgp" type="button">🏆 SGP World Championship</button>
+                </div>		
 			</div>
 
 			<!-- 2027 Sections -->
