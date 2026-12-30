@@ -1,0 +1,191 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import LeagueTable from '../components/LeagueTable.astro';
+---
+
+<html lang="en">
+	<head>
+		<BaseHead 
+			title="Speedway League Standings & Tables | SpeedwayWorld" 
+			description="Track official speedway standings across Polish, British, and FIM World Championship competitions." 
+		/>
+		<style>
+			.standings-page {
+				width: 960px;
+				max-width: calc(100% - 2rem);
+				margin: 0 auto;
+				padding: 2rem 1rem 4rem;
+			}
+			.standings-hero {
+				text-align: center;
+				margin-bottom: 2rem;
+				padding-bottom: 1.5rem;
+				border-bottom: 1px solid var(--text-lighter, #e5e7eb);
+			}
+			.standings-hero h1 {
+				font-size: clamp(1.8rem, 4vw, 2.75rem);
+				margin: 0 0 0.5rem;
+				font-family: var(--font-display, inherit);
+			}
+			.standings-hero p {
+				color: rgb(var(--gray-dark, 75, 85, 99));
+				max-width: 640px;
+				margin: 0 auto 1.25rem;
+				line-height: 1.6;
+			}
+			.season-switch {
+				display: inline-flex;
+				gap: 0.4rem;
+				margin-bottom: 1.25rem;
+				padding: 0.3rem;
+				background: var(--text-lighter, #f3f4f6);
+				border-radius: 999px;
+			}
+			.season-btn {
+				padding: 0.45rem 1.2rem;
+				border: none;
+				border-radius: 999px;
+				background: transparent;
+				color: var(--text, #111);
+				font-size: 0.9rem;
+				font-weight: 700;
+				cursor: pointer;
+				transition: all 0.15s ease;
+			}
+			.season-btn.active {
+				background: var(--text, #111);
+				color: #fff;
+			}
+			.league-tabs {
+				display: flex;
+				flex-wrap: wrap;
+				justify-content: center;
+				gap: 0.6rem;
+			}
+			.tab-btn {
+				padding: 0.55rem 1.1rem;
+				border: 1px solid var(--text-lighter, #d1d5db);
+				border-radius: 999px;
+				background: #fff;
+				color: var(--text, #111);
+				font-size: 0.9rem;
+				font-weight: 600;
+				cursor: pointer;
+				transition: all 0.15s ease;
+			}
+			.tab-btn:hover {
+				border-color: var(--accent, #d32f2f);
+				color: var(--accent, #d32f2f);
+			}
+			.tab-btn.active {
+				background: var(--accent, #d32f2f);
+				border-color: var(--accent, #d32f2f);
+				color: #fff;
+			}
+			.table-section {
+				margin-bottom: 2.5rem;
+			}
+			.table-section.hidden {
+				display: none;
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main class="standings-page">
+			<div class="standings-hero">
+				<h1>Speedway Standings &amp; Tables</h1>
+				<p>
+					Official league standings and world championship points across Polish, British, and FIM Speedway competitions.
+				</p>
+
+				<div>
+					<div class="season-switch" role="tablist" aria-label="Select season">
+						<button class="season-btn" data-season="2026" type="button">2026 Season</button>
+						<button class="season-btn active" data-season="2027" type="button">2027 Season</button>
+					</div>
+				</div>
+
+				<div class="league-tabs" role="tablist" aria-label="Filter league standings">
+					<button class="tab-btn active" data-filter="all" type="button">All Tables</button>
+					<button class="tab-btn" data-filter="pge-ekstraliga" type="button">🇵🇱 PGE Ekstraliga</button>
+					<button class="tab-btn" data-filter="sgb-premiership" type="button">🇬🇧 SGB Premiership</button>
+					<button class="tab-btn" data-filter="sgb-championship" type="button">🇬🇧 SGB Championship</button>
+					<button class="tab-btn" data-filter="sgp" type="button">🏆 SGP World Championship</button>
+				</div>
+			</div>
+
+			<!-- 2027 Sections -->
+			<section class="table-section" data-season="2027" data-league="pge-ekstraliga">
+				<LeagueTable league="pge-ekstraliga" season="2027" />
+			</section>
+
+			<section class="table-section" data-season="2027" data-league="sgb-premiership">
+				<LeagueTable league="sgb-premiership" season="2027" />
+			</section>
+
+			<section class="table-section" data-season="2027" data-league="sgb-championship">
+				<LeagueTable league="sgb-championship" season="2027" />
+			</section>
+
+			<section class="table-section" data-season="2027" data-league="sgp">
+				<LeagueTable league="sgp" season="2027" />
+			</section>
+
+			<!-- 2026 Sections (delete these 4 sections later when retiring 2026) -->
+			<section class="table-section hidden" data-season="2026" data-league="pge-ekstraliga">
+				<LeagueTable league="pge-ekstraliga" season="2026" />
+			</section>
+
+			<section class="table-section hidden" data-season="2026" data-league="sgb-premiership">
+				<LeagueTable league="sgb-premiership" season="2026" />
+			</section>
+
+			<section class="table-section hidden" data-season="2026" data-league="sgb-championship">
+				<LeagueTable league="sgb-championship" season="2026" />
+			</section>
+
+			<section class="table-section hidden" data-season="2026" data-league="sgp">
+				<LeagueTable league="sgp-2026" season="2026" />
+			</section>
+		</main>
+		<Footer />
+
+		<script>
+			const seasonButtons = document.querySelectorAll('.season-btn');
+			const leagueButtons = document.querySelectorAll('.tab-btn');
+			const sections = document.querySelectorAll('.table-section');
+
+			let activeSeason = '2027';
+			let activeLeague = 'all';
+
+			const filterTables = () => {
+				sections.forEach((sec) => {
+					const matchesSeason = sec.getAttribute('data-season') === activeSeason;
+					const matchesLeague = activeLeague === 'all' || sec.getAttribute('data-league') === activeLeague;
+					sec.classList.toggle('hidden', !(matchesSeason && matchesLeague));
+				});
+			};
+
+			seasonButtons.forEach((btn) => {
+				btn.addEventListener('click', () => {
+					activeSeason = btn.getAttribute('data-season') || '2027';
+					seasonButtons.forEach((b) => b.classList.remove('active'));
+					btn.classList.add('active');
+					filterTables();
+				});
+			});
+
+			leagueButtons.forEach((btn) => {
+				btn.addEventListener('click', () => {
+					activeLeague = btn.getAttribute('data-filter') || 'all';
+					leagueButtons.forEach((b) => b.classList.remove('active'));
+					btn.classList.add('active');
+					filterTables();
+				});
+			});
+		</script>
+	</body>
+</html>
