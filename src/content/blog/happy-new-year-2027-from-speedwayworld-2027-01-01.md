@@ -25,8 +25,11 @@ First, thank you for making SpeedwayWorld part of your race-week routine through
 ### What’s Ahead in 2027
 
 If the upcoming calendar is anything to go by, 2027 is shaping up to be an unforgettable season across the globe:
+
 • Speedway Grand Prix (SGP): The individual world championship launches in Donji Kraljevec on May 1, makes a historic stop at Ipswich’s Foxhall Heath in August for the British GP, and returns to Adelaide in October for a double-header finale.
+
 • British Premiership: Tapes go up early this spring when reigning champions Belle Vue face Sheffield in the KO Cup on March 29, with plenty of winter rider moves—including Dan Bewley’s switch to Ipswich—already setting up fierce rivalries.
+
 • International & Continental Showdowns: From the Speedway of Nations semi-finals in Glasgow and Macon to the final in Västervik, alongside the European Championship (SEC) and international team rivalries, national pride will be on the line all summer.
 
 ### Stay Connected All Season
