@@ -33,7 +33,7 @@ If the upcoming calendar is anything to go by, 2027 is shaping up to be an unfor
 
 Over the coming months, we’ll have you covered with breaking news, team declarations, heat-by-heat results, and analysis from every major track.
 
-We want to hear from you: Which 2027 meeting or rider move are you most excited to watch? Drop your predictions in the comments below—and here’s to a safe, fast, and thrilling 2027!
+We want to hear from you: Which 2027 meeting or rider move are you most excited to watch? Drop your predictions in to the [contact form](/contact/) —and here’s to a safe, fast, and thrilling 2027!
 
 ***
 
