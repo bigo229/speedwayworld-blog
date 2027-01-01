@@ -39,4 +39,4 @@ We want to hear from you: Which 2027 meeting or rider move are you most excited 
 
 *News and Image Credits:*
 
-* Content courtesy of [speedwayworld](https://speedwayworld-blog.bigo229.workers.dev)
+* Content courtesy of [SPEEDWAYWORLD](https://speedwayworld-blog.bigo229.workers.dev)
