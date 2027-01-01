@@ -37,21 +37,37 @@ Contested over four intense rounds in just eight days, this year’s national se
 Fifteen seeded riders selected by Motorcycling Australia's Track Commission are joined by Mildura home favourite Justin Sedgmen, who takes the Round 1 wildcard berth:
 
 • Jack Holder (Defending Champion – 2023, 2026)
+
 • Chris Holder (4x Australian Champion – 2008, 2011, 2012, 2014)
+
 • Rohan Tungate (2018 Australian Champion)
+
 • Jaimon Lidsey (2026 Series Runner-Up & Mildura Local)
+
 • Ryan Douglas (Newly Crowned 2027 FIM Oceania Champion)
+
 • Beau Bailey (2026 Phil Crump Classic Winner & Aussie U21 Champion)
+
 • Zach Cook
+
 • Ben Cook
+
 • Tate Zischke
+
 • Mitchell McDiarmid
+
 • James Pearson
+
 • Michael West
+
 • Alexander Adamson
+
 • Jack Morrison
+
 • Jake Turner
+
 • Justin Sedgmen (Round 1 Mildura Wildcard)
+
 (Meeting Reserves: Nate Smith, Tayla Street, Lawson Black)
 
 ### Key Storylines to Watch in Mildura
@@ -89,4 +105,4 @@ Stay tuned to SpeedwayWorld tomorrow for full Round 1 heat results, final standi
 
 * Content courtesy of [SPEEDWAYWORLD](https://speedwayworld-blog.bigo229.workers.dev)
 * Content courtesy of [AUSTRALIANSPEEDWAYCHAMPIONSHIPS.COM.AU](https://www.australianspeedwaychampionships.com.au/news/2027-australian-speedway-championship-rider-list/)
-* Photo via [AUSTRALIANSPEEDWAYCHAMPIONSHIPS.COM.AU](https://www.australianspeedwaychampionships.com.au/wp-content/uploads/2026/01/The-round-one-final-with-Lidsey-red-Holder-blue-Tungate-obscured-and-Cook-white-1200x800.jpg
+* Photo via [AUSTRALIANSPEEDWAYCHAMPIONSHIPS.COM.AU](https://www.australianspeedwaychampionships.com.au/wp-content/uploads/2026/01/The-round-one-final-with-Lidsey-red-Holder-blue-Tungate-obscured-and-Cook-white-1200x800.jpg)
