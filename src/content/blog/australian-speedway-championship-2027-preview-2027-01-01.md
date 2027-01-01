@@ -1,4 +1,3 @@
-
 ---
 title: "Australian Speedway Championship 2027 Preview"
 pubDate: "2027-01-01"
