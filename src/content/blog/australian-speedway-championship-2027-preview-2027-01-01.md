@@ -89,3 +89,4 @@ Stay tuned to SpeedwayWorld tomorrow for full Round 1 heat results, final standi
 
 * Content courtesy of [SPEEDWAYWORLD](https://speedwayworld-blog.bigo229.workers.dev)
 * Content courtesy of [AUSTRALIANSPEEDWAYCHAMPIONSHIPS.COM.AU](https://www.australianspeedwaychampionships.com.au/news/2027-australian-speedway-championship-rider-list/)
+* Photo via [AUSTRALIANSPEEDWAYCHAMPIONSHIPS.COM.AU](https://www.australianspeedwaychampionships.com.au/wp-content/uploads/2026/01/The-round-one-final-with-Lidsey-red-Holder-blue-Tungate-obscured-and-Cook-white-1200x800.jpg
