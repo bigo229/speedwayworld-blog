@@ -13,6 +13,7 @@ category: "FIM Speedway"
 
 ## Australian Speedway Championship 2027 Preview
 
+
 ### Centenary Title Battle Begins: 2027 Australian Solo Championship Round 1 Preview
 
 The historic Australian Solo Speedway Championship celebrates its 100-year milestone in style when the 2027 title chase roars into life tomorrow—Saturday, January 2, 2027—at Olympic Park Speedway in Mildura, Victoria.
