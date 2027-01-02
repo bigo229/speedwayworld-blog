@@ -13,6 +13,8 @@ category: "British Speedway"
 
 ## British Championship Pre-season Roundup 2027
 
+***
+
 ### Stability, Youth & Heavyweight Heat Leaders: Inside the 2027 British Championship Line-Ups
 
 ![British Championship Pre-season Roundup 2027](/images/blog/action26_pol_scu6_TL-scaled.jpg)
@@ -39,6 +41,7 @@ However, one crucial regulatory tweak has opened the door for fascinating winter
 
 ## Club-by-Club 2027 Line-Up Breakdown
 
+***
 
 ### Berwick Bandits (2026 KO Cup Holders)
 
