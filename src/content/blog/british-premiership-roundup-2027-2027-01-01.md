@@ -15,7 +15,7 @@ category: "British Speedway"
 
 ### Blockbuster Transfers & Rising Stars: Inside All Six 2027 British Premiership Line-Ups
 
-![British Premiership Pre-season Roundup 2027](action26_lei_bv9_SD-scaled.jpg)
+![British Premiership Pre-season Roundup 2027](/images/blog/action26_lei_bv9_SD-scaled.jpg)
 
 With all six top-flight clubs locking in their seven-rider septets well ahead of spring, the 2027 ROWE Motor Oil Premiership promises to be one of the most fiercely contested campaigns in recent memory.
 
