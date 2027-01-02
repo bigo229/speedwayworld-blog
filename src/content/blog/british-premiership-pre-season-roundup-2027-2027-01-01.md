@@ -13,6 +13,7 @@ category: "British Speedway"
 
 ## British Premiership Pre-season Roundup 2027
 
+
 ### Blockbuster Transfers & Rising Stars: Inside All Six 2027 British Premiership Line-Ups
 
 ![British Premiership Pre-season Roundup 2027](/images/blog/action26_lei_bv9_SD-scaled.jpg)
@@ -34,6 +35,7 @@ Alongside major off-season transfers—highlighted by Dan Bewley departing champ
 • 2027 Rising Stars: King's Lynn exercised their protection option to keep Jody Scott, while Ace Pijper (Northampton), Vinnie Foord (Ipswich), Jordy Loftus (Leicester), Ryan Ingram (Sheffield), and Freddy Hodder (Belle Vue) all step into full-time Premiership Rising Star berths.
 
 ## Club-by-Club 2027 Line-Up Breakdown
+
 
 
 ### Belle Vue Aces (Defending League Champions)
