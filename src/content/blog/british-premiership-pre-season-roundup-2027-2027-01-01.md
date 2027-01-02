@@ -3,7 +3,7 @@ title: "British Premiership Pre-season Roundup 2027"
 pubDate: "2027-01-02"
 description: "British Premiership Pre-season Roundup 2027"
 author: "SpeedwayWorld WebTeam"
-heroImage: /images/blog/league-tables/standings-hero-scaled.jpg
+heroImage: /images/blog/league-tables/speedway-standings-hero-scaled.jpg
 tags:
   - "news"
   - "SGB"
